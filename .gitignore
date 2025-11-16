@@ -1,0 +1,91 @@
+# ================================================
+# 🔹 ARCHIVOS SENSIBLES / CONFIGURACIONES
+# ================================================
+.env
+*.env
+*.env.*
+.env.local
+config.json
+secrets.json
+
+# ================================================
+# 🔹 SISTEMA OPERATIVO
+# ================================================
+.DS_Store
+Thumbs.db
+
+# ================================================
+# 🔹 LOGS
+# ================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ================================================
+# 🔹 DIRECTORIOS DE DEPENDENCIAS
+# ================================================
+# Node (Frontend / API Gateway)
+node_modules/
+jspm_packages/
+
+# Python (Backends)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+
+# ================================================
+# 🔹 BUILDS Y ARCHIVOS GENERADOS AUTOMÁTICAMENTE
+# ================================================
+dist/
+build/
+out/
+.cache/
+coverage/
+*.coverage
+*.pyc
+
+# ================================================
+# 🔹 EDITORES Y ENTORNOS
+# ================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================================
+# 🔹 DOCKER
+# ================================================
+*.pid
+*.sock
+*.tar
+docker-compose.override.yml
+
+# ================================================
+# 🔹 TEST
+# ================================================
+pytest_cache/
+.coverage
+htmlcov/
+
+# ================================================
+# 🔹 BACKEND ESPECÍFICO
+# ================================================
+# FastAPI temp files
+backend/tmp/
+backend/.mypy_cache/
+backend/.pytest_cache/
+
+# ================================================
+# 🔹 FRONTEND ESPECÍFICO
+# ================================================
+*.eslintcache
+*.stylelintcache
+vite.config.local.*

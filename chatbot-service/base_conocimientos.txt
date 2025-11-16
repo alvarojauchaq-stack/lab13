@@ -1,0 +1,109 @@
+=== CARNÉ UNIVERSITARIO ===
+Descripción:
+Procedimiento mediante el cual el estudiante, por intermedio de la Facultad, solicita el carné universitario para su identificación en la universidad. Este documento permite acceder al medio pasaje en el transporte público. La solicitud se registra en el sistema de la Superintendencia Nacional de Educación Superior Universitaria (SUNEDU) a través de la Facultad. El entregable es el carné universitario, con vigencia anual. El monto que el estudiante abona a la cuenta de la UNI por la tramitación es fijado por la SUNEDU en su Texto Único de Procedimientos Administrativos (TUPA) y transferido a su cuenta para la emisión del carné.
+
+Requisitos:
+- Estar matriculado en el periodo académico vigente.
+- Pago del monto: S/ 17.70 (vía INTRALU).
+- Contar con datos actualizados y fotografía en la intranet de la UNI.
+
+Procedimiento:
+1. Rellenar la ficha de datos desde la intranet del estudiante.
+2. Cargar imágenes nítidas del anverso y reverso del DNI.
+3. Ingresar dirección actual, número de celular, fecha de nacimiento, género y ubigeo.
+
+Plazo de entrega:
+Depende estrictamente de la programación realizada por la SUNEDU.
+
+URL: https://dirce.uni.edu.pe/tramite/carne-universitario
+
+
+=== CONSTANCIA  DE ESTUDIOS SIMPLE ===
+Descripción:
+Procedimiento mediante el cual se expide un certificado de estudios simple (código, nombre, créditos y notas). Puede ser solicitado por el estudiante o egresado para trámites de índole personal. Se verifica el cumplimiento de los requisitos y se emite el certificado, el cual tiene vigencia indeterminada.
+
+Requisitos:
+- Pago del monto: S/ 84.70 (vía INTRALU).
+
+Procedimiento:
+1. Una vez realizado el pago, se iniciará el trámite. DIRCE enviará la solicitud a la Facultad de Ingeniería Eléctrica y Electrónica.
+2. La Facultad de Ingeniería Eléctrica y Electrónica acepta la solicitud y envía el certificado a Secretaría General.
+3. Secretaría General envía el resultado a DIRCE, quien finalmente entregará el certificado de estudios al estudiante.
+
+Plazo de entrega:
+5 días hábiles.
+
+URL: https://dirce.uni.edu.pe/tramite/certificado-simple
+
+
+=== CONSTANCIA DE ESTUDIOS DEPURADO ===
+Descripción:
+Procedimiento mediante el cual se expide el certificado de estudios depurado, documento que muestra las notas de las asignaturas con código, nombre, créditos y calificación obtenida hasta el décimo ciclo académico aprobado, según reglamento. Puede ser solicitado por el egresado para trámites de índole personal. El certificado tiene vigencia indeterminada.
+
+Requisitos:
+- Pago del monto: S/ 83.10 (vía INTRALU).
+
+Procedimiento:
+1. Una vez realizado el pago, se iniciará el trámite. DIRCE enviará la solicitud a la Facultad de Ingeniería Eléctrica y Electrónica.
+2. La Facultad de Ingeniería Eléctrica y Electrónica acepta la solicitud y envía el certificado a Secretaría General.
+3. Secretaría General envía el resultado a DIRCE, quien finalmente entregará el certificado de estudios al estudiante.
+
+Plazo de entrega:
+5 días hábiles.
+
+URL: https://dirce.uni.edu.pe/tramite/certificado-depurado
+
+
+=== CONSTANCIA DE EGRESADO ===
+Descripción:
+Procedimiento mediante el cual se expide la constancia de egresado, documento que acredita que el alumno ha cursado y aprobado el 100% de los créditos de su respectivo plan de estudios. No requiere renovación.
+
+Requisitos:
+- Haber realizado el pago del monto: S/ 80.00 (vía INTRALU).
+- Fotografía reciente con vestimenta formal, enfocada en el rostro del estudiante (no selfies, escaneadas ni fotos antiguas).
+
+Procedimiento:
+1. Una vez realizado el pago, DIRCE enviará la solicitud a la Facultad de Ingeniería Eléctrica y Electrónica.
+2. La Facultad acepta la solicitud y envía la constancia a Secretaría General.
+3. Secretaría General envía la constancia al estudiante mediante DIRCE.
+
+Plazo de entrega:
+30 días hábiles.
+
+URL: https://dirce.uni.edu.pe/tramite/constancia-egresado
+
+
+
+=== CONSTANCIA DE BACHILLER ===
+Descripción:
+Procedimiento mediante el cual el egresado solicita el Grado de Bachiller, después de haber concluido el 100% del plan de estudios, aprobado un trabajo de investigación y acreditado el conocimiento de un idioma extranjero.
+
+Requisitos:
+- Haber concluido el plan de estudios correspondiente en la Escuela Profesional.
+- Haber aprobado el trabajo de investigación.
+- Acreditar conocimiento básico de un idioma extranjero (preferentemente inglés) o lengua nativa mediante la traducción al español de un documento de al menos dos (02) páginas.
+- No estar sujeto a medida disciplinaria impuesta por la universidad.
+- No tener adeudos en la Facultad de procedencia (económicos, libros, materiales, etc.).
+- Presentar solicitud dirigida al Decano de la Facultad respectiva.
+- Cuatro (04) fotografías tamaño pasaporte a color, fondo blanco.
+- Declaración jurada de cumplimiento de requisitos y condiciones previas.
+
+Procedimiento:
+1. Una vez realizada la solicitud y el pago, DIRCE enviará la solicitud a la Facultad correspondiente.
+2. La Facultad acepta la solicitud y envía la documentación a Secretaría General.
+3. Secretaría General valida y entrega la constancia de bachiller al estudiante.
+
+Pago:
+- Pago del monto: S/ 445.70 (vía INTRALU).
+
+Plazo de entrega:
+- 30 días hábiles.
+
+URL:
+https://dirce.uni.edu.pe/tramite/grado-bachiller
+
+
+
+
+
+

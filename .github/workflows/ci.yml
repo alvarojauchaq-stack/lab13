@@ -1,0 +1,65 @@
+name: CI - Microservices Build & Test
+
+on:
+  push:
+    branches: [ main, auth-service, chatbot-service, user-config-service, api-gateway ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    services:
+      docker:
+        image: docker:24.0.5
+        privileged: true
+
+    steps:
+      # 📌 1. Descargar código
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      # 📌 2. Instalar Docker Compose
+      - name: Install Docker Compose
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y docker-compose
+
+      # 📌 3. Construir imágenes Docker del sistema completo
+      - name: Build microservices
+        run: |
+          docker-compose build
+
+      # 📌 4. Ejecutar pruebas unitarias en cada servicio
+      - name: Run unit tests
+        run: |
+          for service in auth-service chatbot-service user-config-service; do
+            echo "Running tests for $service"
+            docker run --rm $service pytest -q || exit 1
+          done
+
+      # 📌 5. Levantar los contenedores para pruebas de salud
+      - name: Start services
+        run: docker-compose up -d
+
+      # 📌 6. Esperar a que los servicios arranquen
+      - name: Wait for services
+        run: sleep 10
+
+      # 📌 7. Verificar que los servicios responden
+      - name: Health check - API Gateway
+        run: curl -f http://localhost:8000/ || exit 1
+
+      - name: Health check - Auth
+        run: curl -f http://localhost:8001/ || exit 1
+
+      - name: Health check - Chatbot
+        run: curl -f http://localhost:8002/ || exit 1
+
+      - name: Health check - User Config
+        run: curl -f http://localhost:8003/ || exit 1
+
+      # 📌 8. Parar los servicios
+      - name: Shut down
+        run: docker-compose down
